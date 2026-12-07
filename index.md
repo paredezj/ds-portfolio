@@ -48,7 +48,7 @@ Although I am still exploring the different career opportunities within data sci
 Projects in progress. Check back soon!
 
 ## Resume 
-View my resume (PDF)
+[View or Download My Resume (PDF)](./Paredez%20Resume.pdf)
 
 ## Contact
 -**GitHub:** https://github.com/paredezj
