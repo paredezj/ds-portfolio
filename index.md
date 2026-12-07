@@ -47,6 +47,8 @@ Although I am still exploring the different career opportunities within data sci
 ## Projects
 Projects in progress. Check back soon!
 
+## Resume 
+View my resume (PDF)
 
 ## Contact
 -**GitHub:** https://github.com/paredezj
